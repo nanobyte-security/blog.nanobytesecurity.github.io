@@ -64,13 +64,16 @@ The report is the starting line. Set aside time and budget for remediation, and 
 
 ## Quick answers
 
-How long does it take?
+### How long does it take?
+
 It depends on scope. A focused small-business engagement often wraps in a week or two, report included.
 
-Will it break anything?
+### Will it break anything?
+
 Testing is done carefully and within agreed limits. Anything with real risk of disruption gets discussed before it's attempted. Attacks are non-destructive, and we stay away from Denial of Service (unless you ask for it).
 
-How often should we test?
+### How often should we test?
+
 At least once a year, and any time something significant changes. A new network, a new application, a migration to the cloud.
 
 ## The bottom line
